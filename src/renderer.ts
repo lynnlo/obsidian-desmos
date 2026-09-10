@@ -194,6 +194,7 @@ export class Renderer {
         iframe.className = "desmos-graph";
         iframe.style.border = "none";
         iframe.scrolling = "no"; // fixme use a non-depreciated function
+        iframe.style = "filter: invert(1) contrast(0.75)" // makes the graph darkmode
         iframe.srcdoc = htmlSrc;
         // iframe.style.display = "none"; // fixme hiding the iframe breaks the positioning
 

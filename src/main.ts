@@ -24,7 +24,7 @@ export default class Desmos extends Plugin {
 
         this.addSettingTab(new SettingsTab(this.app, this));
 
-        this.registerMarkdownCodeBlockProcessor("desmos-graph", async (source, el) => {
+        this.registerMarkdownCodeBlockProcessor("desmos", async (source, el) => {
             try {
                 const graph = Graph.parse(source);
                 await this.renderer.render(graph, el);
